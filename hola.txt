@@ -1,8 +1,11 @@
 -------------------------------
 Comandos git
 -------------------------------
-git init
-git add .
-git commit -m "Primer commit"
-git remote add origin <url-del-repositorio>
-git push -u origin master
+-git init
+-git branch -M main (permite cambiar el nombre de la rama principal a main)
+git add . (agrega todos los archivos al área de preparación para el commit)
+git commit -m "Primer commit" (realiza un commit con el mensaje "Primer commit")
+git remote add origin <url-del-repositorio> (agrega un repositorio remoto con el nombre "origin" y la URL especificada)
+git push -u origin main (envía los cambios al repositorio remoto en la rama "main" y establece "origin" como el repositorio remoto predeterminado para futuras operaciones de push)
+
+hola este es un cambio
