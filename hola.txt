@@ -1,0 +1,8 @@
+-------------------------------
+Comandos git
+-------------------------------
+git init
+git add .
+git commit -m "Primer commit"
+git remote add origin <url-del-repositorio>
+git push -u origin master
