@@ -7,5 +7,7 @@ git add . (agrega todos los archivos al área de preparación para el commit)
 git commit -m "Primer commit" (realiza un commit con el mensaje "Primer commit")
 git remote add origin <url-del-repositorio> (agrega un repositorio remoto con el nombre "origin" y la URL especificada)
 git push -u origin main (envía los cambios al repositorio remoto en la rama "main" y establece "origin" como el repositorio remoto predeterminado para futuras operaciones de push)
+git push origin --all (envía todas las ramas al repositorio remoto "origin")
 
-hola este es un cambio
+git tag -a v1.0.0 -m "Versión 1.0.0" (crea una etiqueta anotada con el nombre "v1.0.0" y el mensaje "Versión 1.0.0")
+git push origin v1.0.0 (envía la etiqueta "v1.0.0" al repositorio remoto "origin")
